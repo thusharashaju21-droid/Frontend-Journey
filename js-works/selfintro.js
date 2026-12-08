@@ -1,6 +1,7 @@
 console.log("Thushara")
 console.log(21)
 console.log("Thrissur")
+console.log("My name is Thushara vs,iam comming from chalakudy,im recently graduted of diploma in computer engineering ,im currenlty internship at luminar technolab,im currenlty learnig python,django and react.js");
 
 
 var shopName = "Zudio"
