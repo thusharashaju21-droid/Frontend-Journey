@@ -12,6 +12,7 @@ Building my frontend development skills, one project at a time. 🚀
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </div>
 
@@ -33,6 +34,7 @@ I'm continuously exploring new concepts and building practical projects to impro
 | 📁 `css works` | CSS styling and responsive designs |
 | 📁 `bootstrap-works` | Bootstrap components and layouts |
 | 📁 `tailwind works` | Tailwind CSS practice |
+| 📁 `js-works` | JavaScript basics and coding exercises |
 
 ## 🛠️ Technologies & Tools
 
@@ -40,6 +42,7 @@ I'm continuously exploring new concepts and building practical projects to impro
 - 🎨 CSS3 – Styling and layouts
 - 🅱️ Bootstrap 5 – Responsive UI components
 - 💨 Tailwind CSS – Utility-first styling
+- ⚡ JavaScript – Programming fundamentals and logic building
 - 💻 VS Code – Code editor
 - 🔧 Git & GitHub – Version control
 
@@ -49,6 +52,7 @@ I'm continuously exploring new concepts and building practical projects to impro
 - Improve UI design skills.
 - Practice frontend layouts and components.
 - Explore modern CSS frameworks.
+- Learn JavaScript fundamentals.
 - Create real-world frontend projects.
 
 ## 📈 My Learning Journey
@@ -58,6 +62,7 @@ HTML          ██████████ Completed
 CSS           ██████████ Completed
 Bootstrap     ████████░░ Practicing
 Tailwind CSS  █████░░░░░ Learning
+JavaScript    ███░░░░░░░ Learning
 ```
 
 ## 🔗 Connect With Me
