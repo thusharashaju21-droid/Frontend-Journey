@@ -11,7 +11,7 @@ Variables are used to store data in JavaScript.
 - `const` – Block-scoped variable; cannot be reassigned.
 
 ```javascript
-var name = "Farsin";
+var name = "thushara";
 let age = 20;
 const country = "India";
 ```
@@ -31,7 +31,7 @@ Data types define the type of value stored in a variable.
 ```javascript
 let age = 20;
 let price = 99.5;
-let name = "Farsin";
+let name = "thushara";
 let isStudent = true;
 let result = null;
 let address;
